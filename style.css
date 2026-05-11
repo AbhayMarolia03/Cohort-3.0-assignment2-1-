@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #efeded;
+  color: #5b0000;
+
+  /* Remove scrolling */
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+
+  padding: 20px 40px;
+
+  position: relative;
+}
+
+.star {
+  position: absolute;
+  left: 15px;
+  top: 10px;
+
+  font-size: 55px;
+  color: red;
+  font-weight: bold;
+}
+
+.future-text {
+  position: absolute;
+  right: 30px;
+  top: 20px;
+
+  font-size: 9px;
+  text-align: right;
+
+  color: #7a5555;
+}
+
+.hero {
+  width: 70%;
+  margin: auto;
+}
+
+/* Main Heading */
+.hero h1 {
+  font-size: 42px;
+  line-height: 0.95;
+  font-weight: 700;
+}
+
+.light-text {
+  color: #c7b1b1;
+}
+
+.orange-shape {
+  display: inline-block;
+
+  width: 50px;
+  height: 24px;
+
+  border-radius: 20px;
+
+  background: linear-gradient(to right, #300000, orange);
+
+  vertical-align: middle;
+}
+
+.description {
+  width: 280px;
+
+  margin-top: 15px;
+
+  font-size: 11px;
+  line-height: 1.4;
+
+  color: #5d4d4d;
+}
+
+.side-text {
+  position: absolute;
+
+  left: 15px;
+  top: 290px;
+
+  font-size: 22px;
+
+  line-height: 1.1;
+
+  text-decoration: underline;
+}
+
+.cards {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin-top: 15px;
+}
+
+.card {
+  width: 170px;
+  height: 180px;
+  border-radius: 18px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bottom-text {
+  .bottom-text {
+    text-align: center;
+
+    margin-top: 25px;
+  }
+}
+
+.bottom-text h2 {
+  font-size: 38px;
+  text-align: center;
+  line-height: 1;
+}
+
+.bottom-text h2 span {
+  color: #c7b1b1;
+}
+
+.bottom-text p {
+  width: 280px;
+
+  margin: 12px auto;
+
+  font-size: 11px;
+
+  color: #5d4d4d;
+}
